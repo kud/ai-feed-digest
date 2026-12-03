@@ -221,6 +221,8 @@ npm run build
 
 The static site can be deployed to any hosting platform that supports Next.js (Vercel, Netlify, etc.).
 
+> The project's Vercel deployment is paused and Git deploys are off (`vercel.json`) since 2026-12-03.
+
 ## License
 
 MIT
