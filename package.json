@@ -14,11 +14,11 @@
     "publish": "sh ./scripts/publish.sh"
   },
   "dependencies": {
-    "@opencode-ai/sdk": "0.14.7",
+    "@opencode-ai/sdk": "1.19.6",
     "gray-matter": "^4.0.3",
-    "html-to-text": "^9.0.5",
-    "next": "15.5.4",
-    "ora": "9.0.0",
+    "html-to-text": "^10.0.1",
+    "next": "16.5.1",
+    "ora": "10.0.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-markdown": "^10.1.0",
@@ -29,13 +29,13 @@
   },
   "devDependencies": {
     "@types/html-to-text": "9.0.4",
-    "@types/node": "^24.7.2",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.2.2",
     "@types/react-dom": "^19.2.1",
-    "eslint": "^9.37.0",
-    "eslint-config-next": "15.5.4",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "16.5.1",
     "sharp": "0.35.6",
     "tsx": "^4.20.6",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   }
 }
