@@ -51,7 +51,6 @@ async function ensureClient(config: DigestConfig): Promise<ClientWrapper | null>
       const instance = await mod.createOpencode({
         config: {
           model: config.opencode.model,
-          ...(config.opencode.agent ? { agent: config.opencode.agent } : {}),
           ...readConfigOverride()
         }
       });
@@ -88,8 +87,7 @@ async function issuePrompt(client: OpencodeClient, prompt: string, config: Diges
       body: {
         model,
         parts: [{ type: "text", text: prompt }],
-        ...(config.opencode.agent ? { agent: { id: config.opencode.agent } } : {}),
-        responseStyle: "text"
+        ...(config.opencode.agent ? { agent: config.opencode.agent } : {})
       }
     });
 

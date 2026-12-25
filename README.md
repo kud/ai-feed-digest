@@ -32,7 +32,7 @@ Each edition markdown now includes additional frontmatter fields for richer UI (
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 22+
 - An OpenAI-compatible API (OpenCode, OpenAI, etc.)
 
 ### Installation
