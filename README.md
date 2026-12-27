@@ -8,9 +8,10 @@
   <a href="https://nextjs.org"><img alt="Next.js" src="https://img.shields.io/badge/Next.js-15-black?logo=next.js" /></a>
   <a href="https://www.typescriptlang.org/"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white" /></a>
   <a href="#"><img alt="AI" src="https://img.shields.io/badge/AI-OpenAI%20Compatible-ff6b00" /></a>
-  <a href="https://github.com/kud/ai-feed-digest/pulls"><img alt="PRs Welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" /></a>
-  <a href="#"><img alt="Maintenance" src="https://img.shields.io/badge/maintained-yes-success" /></a>
 </p>
+
+> [!WARNING]
+> **This project is no longer maintained.** I've stopped using it, so it is archived and won't receive fixes. You're welcome to fork it.
 
 An AI-powered RSS feed aggregator that generates elegant daily briefings in your language of choice.
 
